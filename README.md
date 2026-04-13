@@ -1,4 +1,4 @@
-# Project Title: TradeML - Autonomous 3-Stage Committee Trading Engine
+# TradeML - Autonomous 3-Stage Committee Trading Engine
 
 **Role:** Machine Learning Engineer / Quantitative Developer
 **Tech Stack:** Python, Pandas, Scikit Learn (Random Forest, Logistic Regression, Linear Regression), Binance API, TimeSeries Split Cross Validation
