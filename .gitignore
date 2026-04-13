@@ -1,0 +1,4 @@
+# Ignore large dataset files
+*.csv
+eth_24h_training_data.csv
+*.pkl
